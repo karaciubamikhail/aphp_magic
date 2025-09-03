@@ -1,0 +1,8 @@
+{
+    "name": "objects/auth",
+    "autoload": {
+        "psr-4": {
+            "Objects\\": "Objects/"
+        }
+    }
+}
